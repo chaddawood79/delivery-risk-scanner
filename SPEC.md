@@ -15,7 +15,7 @@ A command-line tool that reads a CSV export of my delivery tracker and flags del
 - Stale: Last updated is more than --stale-days before today and Status is not Done.
 - Stale block: Status is Blocked but the item in "Blocked by" is Done.
 - Overloaded owner: one owner has 4 or more High-priority items due in the same calendar week (Monday to Sunday). Done items are left out.
-- Milestone at risk: Forecast date is later than Target date. Milestones marked Done are ignored.
+- Milestone at risk: Forecast date is later than Target date. Milestones marked Done or Complete are ignored.
 - Overall status: Red if any milestone is at risk; Amber if 3 or more items are past due or stale; otherwise Green. An item that is both past due and stale counts once toward Amber.
 
 ## Output
