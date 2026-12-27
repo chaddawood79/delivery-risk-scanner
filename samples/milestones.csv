@@ -1,0 +1,6 @@
+Milestone,Target date,Forecast date,Owner,Status
+M1 Design and route inventory complete,2027-01-13,2027-01-13,Priya Nair,Complete
+M2 Core payment routes live in staging,2027-02-05,2027-02-12,Marcus Bell,On track
+M3 Security sign-off (PCI review and pen test),2027-02-19,2027-02-19,Elena Ruiz,On track
+M4 Load test and UAT sign-off,2027-02-19,2027-02-19,Daniel Okafor,On track
+M5 Production cutover and closeout,2027-02-26,2027-02-26,Sofia Lindqvist,On track

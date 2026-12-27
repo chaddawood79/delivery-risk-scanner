@@ -1,0 +1,25 @@
+ID,Title,Workstream,Owner,Status,Priority,Start date,Due date,% complete,Blocked by,Last updated,Notes
+API-01,Inventory current gateway routes,API,Priya Nair,Done,High,2027-01-04,2027-01-08,100,,2027-01-08,142 routes catalogued
+API-02,Define target gateway config standards,API,Priya Nair,Done,High,2027-01-06,2027-01-13,100,,2027-01-13,Standards approved by architecture review
+API-03,Migrate payment authorization routes,API,Marcus Bell,Done,High,2027-01-11,2027-01-22,100,,2027-01-22,"Live in staging, contract tests passing"
+API-04,Migrate refunds and settlement routes,API,Marcus Bell,In progress,High,2027-01-18,2027-01-20,45,,2027-01-25,"Refund routes done, settlement in progress"
+API-05,Configure rate limiting and quotas,API,Priya Nair,In progress,Medium,2027-01-20,2027-02-05,35,,2027-01-25,Partner tiers defined
+API-06,Decommission legacy gateway routes,API,Marcus Bell,Not started,Medium,2027-02-15,2027-02-24,0,,2027-01-22,Starts after cutover readiness review
+SEC-01,Threat model for new gateway,Security,Elena Ruiz,Done,High,2027-01-04,2027-01-12,100,,2027-01-12,Reviewed with security architecture
+SEC-02,Configure mTLS between gateway and services,Security,Tom Hayes,Done,High,2027-01-11,2027-01-20,100,,2027-01-20,Certificates issued for all services
+SEC-03,Migrate OAuth client credentials,Security,Elena Ruiz,In progress,High,2027-01-19,2027-01-22,50,,2027-01-25,18 of 36 partner clients migrated
+SEC-04,Set up WAF rules,Security,Tom Hayes,In progress,Medium,2027-01-21,2027-02-04,30,,2027-01-24,Baseline rule set applied in staging
+SEC-05,PCI DSS scope review,Security,Daniel Okafor,Not started,High,2027-02-01,2027-02-10,0,,2027-01-22,Session with assessor booked for Feb 1
+SEC-06,Penetration test and fixes,Security,Tom Hayes,Not started,High,2027-02-11,2027-02-19,0,,2027-01-22,Vendor confirmed
+TST-01,Write test plan,Testing,Daniel Okafor,Done,High,2027-01-04,2027-01-11,100,,2027-01-11,Signed off by QA lead
+TST-02,Build contract tests for payment APIs,Testing,Daniel Okafor,In progress,High,2027-01-07,2027-01-22,80,,2027-01-08,Running in CI on every merge
+TST-03,Regression suite on staging,Testing,Daniel Okafor,Blocked,High,2027-01-20,2027-02-05,30,API-03,2027-01-25,First full run passed
+TST-04,Load test at 2x peak traffic,Testing,Daniel Okafor,Not started,High,2027-02-08,2027-02-12,0,,2027-01-22,Test environment reserved
+TST-05,Partner sandbox integration tests,Testing,Daniel Okafor,Not started,High,2027-02-03,2027-02-12,0,,2027-01-22,5 partners confirmed for sandbox testing
+TST-06,User acceptance testing sign-off,Testing,Daniel Okafor,Not started,High,2027-02-08,2027-02-12,0,,2027-01-22,Business testers named
+REL-01,Release plan and cutover runbook,Release,Sofia Lindqvist,Done,High,2027-01-11,2027-01-22,100,,2027-01-22,Approved by change board
+REL-02,Set up monitoring dashboards and alerts,Release,Tom Hayes,In progress,Medium,2027-01-18,2027-02-01,50,,2027-01-25,Latency and error dashboards built
+REL-03,Partner communication plan,Release,Sofia Lindqvist,In progress,Medium,2027-01-20,2027-01-29,55,,2027-01-25,Draft notice in review
+REL-04,Rollback plan and dry run,Release,Daniel Okafor,Not started,High,2027-02-08,2027-02-11,0,,2027-01-22,Dry run slot booked for Feb 16
+REL-05,Production cutover (phased 10/50/100%),Release,Priya Nair,Not started,High,2027-02-22,2027-02-24,0,,2027-01-22,Change window approved
+REL-06,Hypercare and project closeout,Release,Sofia Lindqvist,Not started,Medium,2027-02-24,2027-02-26,0,,2027-01-22,On-call rota drafted
