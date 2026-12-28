@@ -9,15 +9,19 @@ A command-line tool that reads a CSV export of my delivery tracker and flags del
 - Dates in YYYY-MM-DD format.
 - Sample data: `samples/work-items.csv` and `samples/milestones.csv`.
 - Optional second CSV: the "Milestones" tab (Milestone, Target date, Forecast date, Owner, Status), passed with --milestones.
-- An invalid or blank date, or a missing column, stops the run with an error. Date errors name the row and column.
+- Start date may be blank. Due date and Last updated are required, as are both milestone dates.
+- An invalid date, a blank required date or a missing column stops the run with an error. Date errors name the row and column.
+- Capitalization of Status and Priority does not matter.
+- A priority that is not High, Medium or Low (including blank) prints a warning. The item is still checked, but does not count as High.
 - If "Blocked by" is blank or names an unknown ID, the item is not flagged as a stale block. An unknown ID also prints a warning.
 
 ## Rules
+- "Done" in these rules means a status of Done, Complete or Completed, for work items and milestones.
 - Past due: Due date is before today and Status is not Done.
 - Stale: Last updated is more than --stale-days before today and Status is not Done.
 - Stale block: Status is Blocked but the item in "Blocked by" is Done.
 - Overloaded owner: one owner has 4 or more High-priority items due in the same calendar week (Monday to Sunday). Done items are left out.
-- Milestone at risk: Forecast date is later than Target date. Milestones marked Done or Complete are ignored.
+- Milestone at risk: Forecast date is later than Target date. Done milestones are ignored.
 - Overall status: Red if any milestone is at risk; Amber if 3 or more items are past due or stale, or if there is any stale block or overloaded owner; otherwise Green. An item that is both past due and stale counts once toward Amber.
 
 ## Output

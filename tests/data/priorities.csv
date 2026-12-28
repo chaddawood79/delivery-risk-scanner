@@ -1,0 +1,8 @@
+ID,Title,Workstream,Owner,Status,Priority,Start date,Due date,% complete,Blocked by,Last updated,Notes
+R-1,Capitals,Test,Ann,Not started,HIGH,2027-01-04,2027-02-01,0,,2027-01-26,Flag
+R-2,Lower case,Test,Ann,Not started,high,2027-01-04,2027-02-02,0,,2027-01-26,Flag
+R-3,Mixed case,Test,Ann,Not started,hIgH,2027-01-04,2027-02-03,0,,2027-01-26,Flag
+R-4,Normal,Test,Ann,Not started,High,2027-01-04,2027-02-04,0,,2027-01-26,Flag
+R-5,Lower case medium,Test,Ann,Not started,medium,2027-01-04,2027-02-04,0,,2027-01-26,No warning
+R-6,Not a known priority,Test,Ann,Not started,Urgent,2027-01-04,2027-02-04,0,,2027-01-26,Warn
+R-7,Blank priority,Test,Ann,Not started,,2027-01-04,2027-02-04,0,,2027-01-26,Warn
